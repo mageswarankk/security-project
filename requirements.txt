@@ -1,14 +1,4 @@
-# Core functionality
 requests
-semgrep
-
-# LangChain + OpenAI
 langchain
 langchain-openai
-
-# Local LLM verification uses subprocess (Ollama); no pip package required
-# But we include useful helpers
-dataclasses-json
-
-# Optional: If you want CLI colors or better logs
-rich
+semgrep
